@@ -30,7 +30,7 @@ pabotesu
 ----  
 
 [github.com - @pabotesu](https://github.com/pabotesu)  
-[twitter - @pab0tesu](https://twitter.com/pab0tesu)  
+[X - @pab0te2u](https://x.com/pab0te2u)  
 [misskey.io - @pabotesu](https://misskey.io/@pabotesu)  
 
 ## Contact
